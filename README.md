@@ -1,6 +1,21 @@
+I completed the challenge: 5
+I feel good about my code: 4
+The app is functional, there are times that I win but I need to change the coding to win more often.
+
+
+
+
+
+
+
+
 # slot-machine-
 slot machine hw
-Description
+
+
+
+<img width="1366" height="548" alt="screenshot3" src="https://github.com/user-attachments/assets/8fab921a-ce43-40e3-b2d4-399a82423075" />
+
 
 Users can choose a minimum or maximum bet, spin three reels with randomly generated icons, and win credits when all three reels match. The game also tracks the user’s credits and includes a reset option to start the game over.
 
