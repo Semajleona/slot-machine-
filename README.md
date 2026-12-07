@@ -15,7 +15,7 @@ slot machine hw
 
 
 <img width="1366" height="548" alt="screenshot3" src="https://github.com/user-attachments/assets/8fab921a-ce43-40e3-b2d4-399a82423075" />
-
+https://todo-list-l0bm.onrender.com
 
 Users can choose a minimum or maximum bet, spin three reels with randomly generated icons, and win credits when all three reels match. The game also tracks the user’s credits and includes a reset option to start the game over.
 
